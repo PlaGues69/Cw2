@@ -1,0 +1,16 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Main paw pad (center) -->
+  <ellipse cx="100" cy="140" rx="35" ry="45" fill="#0066FF"/>
+  
+  <!-- Top left toe -->
+  <ellipse cx="50" cy="60" rx="22" ry="35" fill="#0066FF"/>
+  
+  <!-- Top center-left toe -->
+  <ellipse cx="80" cy="35" rx="24" ry="38" fill="#0066FF"/>
+  
+  <!-- Top center-right toe -->
+  <ellipse cx="120" cy="35" rx="24" ry="38" fill="#0066FF"/>
+  
+  <!-- Top right toe -->
+  <ellipse cx="150" cy="60" rx="22" ry="35" fill="#0066FF"/>
+</svg>
